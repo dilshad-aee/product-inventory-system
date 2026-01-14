@@ -1,0 +1,25 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+.npm/
+npm-debug.log
+
+# SvelteKit
+.svelte-kit/
+build/
+.env
+.env.*
+
+# Go
+backend/product-inventory
+backend/*.exe
+backend/*.test
+backend/go.sum
+
+# IDEs
+.vscode/
+.idea/
+*.swp
