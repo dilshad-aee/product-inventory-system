@@ -25,10 +25,7 @@ type SubVariantRequest struct {
 type CreateProductRequest struct {
 	ProductName  string              `json:"product_name" binding:"required"`
 	ProductCode  string              `json:"product_code" binding:"required"`
-	ProductImage string              `json:"product_image"`
 	HSNCode      string              `json:"hsn_code"`
-	Active       bool                `json:"active"`
-	IsFavourite  bool                `json:"is_favourite"`
 	Variants     []VariantRequest    `json:"variants"`
 	SubVariants  []SubVariantRequest `json:"sub_variants"`
 }
@@ -60,10 +57,7 @@ func CreateProduct(db *gorm.DB) gin.HandlerFunc {
 			ID:           uuid.New(),
 			ProductCode:  req.ProductCode,
 			ProductName:  req.ProductName,
-			ProductImage: req.ProductImage,
 			HSNCode:      req.HSNCode,
-			Active:       req.Active,
-			IsFavourite:  req.IsFavourite,
 			UpdatedDate:  time.Now(),
 		}
 

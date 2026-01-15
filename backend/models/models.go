@@ -13,12 +13,8 @@ type Product struct {
 	ProductID    int64           `gorm:"unique" json:"product_id"`
 	ProductCode  string          `gorm:"unique" json:"product_code"`
 	ProductName  string          `json:"product_name"`
-	ProductImage string          `json:"product_image"`
 	CreatedDate  time.Time       `gorm:"autoCreateTime" json:"created_date"`
 	UpdatedDate  time.Time       `json:"updated_date"`
-	CreatedUser  uuid.UUID       `gorm:"type:uuid" json:"created_user"`
-	IsFavourite  bool            `json:"is_favourite"`
-	Active       bool            `json:"active"`
 	HSNCode      string          `json:"hsn_code"`
 	TotalStock   decimal.Decimal `gorm:"type:numeric(20,8);default:0" json:"total_stock"`
 	

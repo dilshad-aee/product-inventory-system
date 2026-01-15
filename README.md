@@ -1,8 +1,8 @@
 # product inventory system
 
-hey, this is a simple inventory management app i built using go and sveltekit. it helps manage products, variants, and stock levels.
+this is a inventory management sysytem. this is built using go and sveltekit. it helps manage products, variants, and stock levels.
 
-## what you need
+## requirements
 - go (1.23+)
 - node.js (v18+)
 - postgresql database
@@ -10,7 +10,8 @@ hey, this is a simple inventory management app i built using go and sveltekit. i
 ## how to run it
 
 ### 1. database
-first, create a postgres database named `product_inventory`. don't worry about tables, the app creates them automatically when you run it.
+first, create a postgres database named `product_inventory`. 
+the gorm automatically create db tables when we run the backend
 
 ### 2. backend (go)
 open a terminal in the `backend` folder and run:
@@ -26,7 +27,7 @@ open another terminal in the `frontend` folder and run:
 npm install
 npm run dev
 ```
-then open `http://localhost:5173` in your browser.
+then open `http://localhost:5173` in the browser
 
 ## features
 - create products with multiple variants (like size, color)

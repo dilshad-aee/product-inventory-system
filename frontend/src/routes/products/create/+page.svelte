@@ -60,8 +60,6 @@
 			product_name: productName,
 			product_code: productCode,
 			hsn_code: hsnCode,
-			active: true,
-			is_favourite: false,
 			variants: [
 				{ name: 'Flavor', options: validFlavors },
 				{ name: 'Size', options: validSizes }

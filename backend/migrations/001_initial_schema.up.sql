@@ -5,12 +5,8 @@ CREATE TABLE IF NOT EXISTS products (
     product_id BIGINT UNIQUE NOT NULL,
     product_code VARCHAR(255) UNIQUE NOT NULL,
     product_name VARCHAR(255) NOT NULL,
-    product_image VARCHAR(500),
     created_date TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     updated_date TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
-    created_user UUID,
-    is_favourite BOOLEAN DEFAULT FALSE,
-    active BOOLEAN DEFAULT TRUE,
     hsn_code VARCHAR(100),
     total_stock NUMERIC(20,8) DEFAULT 0
 );
